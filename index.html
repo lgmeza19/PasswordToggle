@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Toggle</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="input-box">
+        <input type="password" placeholder="Password" id="password">
+        <img src="https://img.icons8.com/?size=100&id=LuTD5mfgbMdn&format=png&color=000000" alt="eye-icon" id="eyeicon">
+    </div>
+    <script>
+        const eyeicon = document.getElementById("eyeicon");
+        const password = document.getElementById("password");
+
+        eyeicon.onclick = ()=>{
+            if(password.type === "password"){
+                password.type = "text";
+                eyeicon.src = "https://img.icons8.com/?size=100&id=oKCuVJn91KSH&format=png&color=000000";
+            }else{
+                password.type = "password";
+                eyeicon.src = "https://img.icons8.com/?size=100&id=LuTD5mfgbMdn&format=png&color=000000";
+            }
+        }
+    </script>
+</body>
+</html>
